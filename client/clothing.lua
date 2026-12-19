@@ -903,7 +903,7 @@ function ToggleClothing(whic, extra)
 	return false
 end
 
-RegisterNetEvent('qb-radialmenu:ToggleClothing', ToggleClothing)
+RegisterNetEvent('ascend-radialmenu:ToggleClothing', ToggleClothing)
 
 function ToggleProps(whic)
 	local which = whic
@@ -956,7 +956,7 @@ function ToggleProps(whic)
 	end
 end
 
-RegisterNetEvent('qb-radialmenu:ToggleProps', ToggleProps)
+RegisterNetEvent('ascend-radialmenu:ToggleProps', ToggleProps)
 
 for k, v in pairs(Config.Commands) do
 	RegisterCommand(k, v.Func)
@@ -987,7 +987,7 @@ function IncurCooldown(ms)
 end
 
 function Notify(message, color) -- However you want your notifications to be shown, you can switch it up here.
-	QBCore.Functions.Notify(message, color)
+	Ascend.Functions.Notify(message, color)
 end
 
 function IsMpPed(ped)

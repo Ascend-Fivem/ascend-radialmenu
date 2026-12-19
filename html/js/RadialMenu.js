@@ -56,7 +56,7 @@ RadialMenu.prototype.close = function (bool) {
     var self = this;
 
     if (self.currentMenu) {
-        $.post(`https://qb-radialmenu/closeRadial`, JSON.stringify({ delay: bool }));
+        $.post(`https://ascend-radialmenu/closeRadial`, JSON.stringify({ delay: bool }));
         var parentMenu;
         while ((parentMenu = self.parentMenu.pop())) {
             parentMenu.remove();
