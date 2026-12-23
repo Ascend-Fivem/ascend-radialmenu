@@ -805,7 +805,7 @@ function ResetClothing(anim)
 	LastEquipped = {}
 end
 
-RegisterNetEvent('ascend-radialmenu:ResetClothing', ResetClothing)
+RegisterNetEvent('qb-radialmenu:ResetClothing', ResetClothing)
 
 function ToggleClothing(whic, extra)
 	local which = whic
