@@ -206,11 +206,13 @@ local function setRadialState(bool, sendMessage, delay)
     if Config.UseWhilstWalking then
         if bool then
             TriggerEvent('ascend-radialmenu:client:onRadialmenuOpen')
+            TriggerEvent('qb-radialmenu:client:onRadialmenuOpen')
             SetupRadialMenu()
             PlaySoundFrontend(-1, 'NAV', 'HUD_AMMO_SHOP_SOUNDSET', 1)
             controlToggle(true)
         else
             TriggerEvent('ascend-radialmenu:client:onRadialmenuClose')
+            TriggerEvent('qb-radialmenu:client:onRadialmenuClose')
             controlToggle(false)
         end
         SetNuiFocus(bool, bool)
@@ -218,9 +220,11 @@ local function setRadialState(bool, sendMessage, delay)
     else
         if bool then
             TriggerEvent('ascend-radialmenu:client:onRadialmenuOpen')
+            TriggerEvent('qb-radialmenu:client:onRadialmenuOpen')
             SetupRadialMenu()
         else
             TriggerEvent('ascend-radialmenu:client:onRadialmenuClose')
+            TriggerEvent('qb-radialmenu:client:onRadialmenuClose')
         end
         SetNuiFocus(bool, bool)
     end

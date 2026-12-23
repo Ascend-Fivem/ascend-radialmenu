@@ -45,7 +45,7 @@ function createMenu(items) {
 
             if (item.items == null && item.shouldClose != null) {
                 $.post(
-                    "https://qb-radialmenu/selectItem",
+                    "https://ascend-radialmenu/selectItem",
                     JSON.stringify({
                         itemData: item,
                     })
